@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oduwaye Abdulbasit Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0d0f17;
+    color: white;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #a5a1a1;
+}
+
+header nav a {
+    margin-left: 25px;
+    font-size: 16px;
+    color: rgb(212, 212, 212);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+header nav a.active,
+header nav a:hover {
+    color: #00eaff;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text h2 {
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.hero-text h3 {
+    margin: 12px 0;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.highlight {
+    color: #00eaff;
+}
+
+.about-me {
+    margin: 20px 0;
+    color: rgb(200, 200, 200);
+    line-height: 1.6;
+}
+
+.social-links a {
+    margin-right: 15px;
+    font-size: 20px;
+    color: #00eaff;
+    text-decoration: none;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #00eaff;
+    color: #000;
+    font-weight: 600;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+/* IMAGE BOX */
+.hero-image .image-box {
+    width: 330px;
+    height: 380px;
+    background: #00eaff;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 40px #00eaff;
+}
+
+.hero-image .image-box img {
+    width: 95%;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-bottom: 40px;
+    }
+
+    header nav {
+        display: flex;
+    }
+}
+</style>
+
+<body>
+
+    <header>
+        <h2 class="logo">Portfolio.</h2>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="myportabout.html">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Portfolio</a>
+            <a href="contactnav.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hello, It's Me</h2>
+            <h1>Oduwaye Abdulbasit</h1>
+            <h3>And I'm a <span class="highlight">Web Developer</span></h3>
+
+            <p class="about-me">
+                I'm a creative and detail-oriented web developer who enjoys turning ideas into fast,
+                responsive, and accessible websites. I'm passionate about clean, maintainable code and
+                have a strong eye for design and usability. Adaptive and self-motivated, I'm always eager
+                to learn new technologies and collaborate with others to build great user experiences.
+            </p>
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <a class="download-btn" href="sample.html">See Projects</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a class="download-btn" href="#">Download CV</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-box">
+                <img src="image/robot.jpg">
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
